@@ -8,7 +8,7 @@
 
 ## Download
 
-**[Download HADAL for Windows](https://github.com/robo1955/hadal/releases/latest/download/HADAL_Windows.zip)** (626 MB)
+**[Download HADAL for Windows](https://github.com/robo1955/hadal/releases/latest/download/HADAL_Windows.zip)** (621 MB)
 
 1. Unzip the whole folder.
 2. Connect your headset to the PC. Made for Quest 3 over Link, Air Link or Virtual Desktop. This is a PC game and does not install on the headset itself.
